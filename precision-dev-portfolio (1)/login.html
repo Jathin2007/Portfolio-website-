@@ -1,0 +1,413 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>System Login / Register</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="favicon.svg" rel="icon" type="image/svg+xml">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#690005",
+                        "secondary-container": "#454747",
+                        "primary-fixed": "#9cf0ff",
+                        "tertiary-fixed-dim": "#f3bf26",
+                        "tertiary-fixed": "#ffdf96",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-container": "#6f5500",
+                        "outline": "#849396",
+                        "background": "#131313",
+                        "on-secondary-container": "#b4b5b5",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-dim": "#131313",
+                        "tertiary-container": "#fec931",
+                        "primary-container": "#00e5ff",
+                        "inverse-primary": "#006875",
+                        "secondary": "#c6c6c7",
+                        "on-primary": "#00363d",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface": "#121212",
+                        "tertiary": "#ffeac0",
+                        "glass-bg": "rgba(10, 10, 10, 0.8)",
+                        "surface-variant": "#353534",
+                        "surface-bright": "#3a3939",
+                        "on-secondary": "#2f3131",
+                        "inverse-on-surface": "#313030",
+                        "primary-fixed-dim": "#00daf3",
+                        "on-surface-variant": "#bac9cc",
+                        "surface-container-low": "#1c1b1b",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#251a00",
+                        "surface-container-highest": "#353534",
+                        "muted": "#888888",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "border": "#333333",
+                        "on-tertiary": "#3e2e00",
+                        "on-primary-container": "#00626e",
+                        "surface-tint": "#00daf3",
+                        "outline-variant": "#3b494c",
+                        "on-background": "#e5e2e1",
+                        "on-secondary-fixed-variant": "#454747",
+                        "primary": "#c3f5ff",
+                        "on-surface": "#e5e2e1",
+                        "on-primary-fixed": "#001f24",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-primary-fixed-variant": "#004f58",
+                        "error": "#FF3366",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-container": "#201f1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "lg": "64px",
+                        "md": "24px",
+                        "form-width": "480px",
+                        "xl": "120px",
+                        "unit": "8px",
+                        "sm": "8px",
+                        "container-max": "1200px"
+                    },
+                    "fontFamily": {
+                        "section-header": [
+                            "IBM Plex Serif"
+                        ],
+                        "hero-lg-mobile": [
+                            "IBM Plex Serif"
+                        ],
+                        "hero-lg": [
+                            "IBM Plex Serif"
+                        ],
+                        "project-title": [
+                            "IBM Plex Serif"
+                        ],
+                        "body-md": [
+                            "JetBrains Mono"
+                        ],
+                        "nav-link": [
+                            "JetBrains Mono"
+                        ],
+                        "label-sm": [
+                            "JetBrains Mono"
+                        ]
+                    },
+                    "fontSize": {
+                        "section-header": [
+                            "32px",
+                            {
+                                "lineHeight": "1.2",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "hero-lg-mobile": [
+                            "40px",
+                            {
+                                "lineHeight": "1.1",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "hero-lg": [
+                            "64px",
+                            {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "project-title": [
+                            "24px",
+                            {
+                                "lineHeight": "1.3",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "body-md": [
+                            "15px",
+                            {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "nav-link": [
+                            "14px",
+                            {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "700"
+                            }
+                        ],
+                        "label-sm": [
+                            "12px",
+                            {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "400"
+                            }
+                        ]
+                    },
+                    backgroundImage: {
+                        'grid-pattern': `linear-gradient(to right, #333333 1px, transparent 1px),
+                                         linear-gradient(to bottom, #333333 1px, transparent 1px)`
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .blueprint-grid {
+            background-size: 48px 48px;
+            background-image: theme('backgroundImage.grid-pattern');
+            background-position: center center;
+        }
+        
+        /* CRT Scanline Effect */
+        .scanline::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(
+                to bottom,
+                rgba(18, 16, 16, 0) 50%,
+                rgba(0, 0, 0, 0.25) 50%
+            );
+            background-size: 100% 4px;
+            z-index: 50;
+            pointer-events: none;
+        }
+
+        .glitch-hover:hover {
+            animation: glitch-skew 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) both infinite;
+            color: theme('colors.primary-container');
+        }
+
+        @keyframes glitch-skew {
+            0% { transform: skew(0deg); }
+            20% { transform: skew(-10deg); }
+            40% { transform: skew(10deg); }
+            60% { transform: skew(-5deg); }
+            80% { transform: skew(5deg); }
+            100% { transform: skew(0deg); }
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen font-body-md overflow-hidden relative flex flex-col justify-center items-center scanline">
+<!-- Background Blueprint Grid -->
+<div class="absolute inset-0 blueprint-grid opacity-20 pointer-events-none z-0"></div>
+<!-- Top Left Badge -->
+<a class="absolute top-md left-md z-20 flex items-center gap-sm" href="index.html">
+<span class="material-symbols-outlined text-primary-container text-[16px]" style="font-variation-settings: 'FILL' 1;">security</span>
+<span class="font-nav-link text-nav-link text-primary-container border border-primary-container px-sm py-[4px] uppercase tracking-widest bg-[rgba(0,229,255,0.1)]">SECURE_CONNECTION</span>
+</a>
+<!-- Top Right Badge -->
+<div class="absolute top-md right-md z-20 flex items-center gap-sm">
+<span class="font-nav-link text-nav-link text-tertiary-fixed-dim border border-tertiary-fixed-dim px-sm py-[4px] uppercase tracking-widest bg-[rgba(243,191,38,0.1)]">SYSTEM_ACTIVE</span>
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<!-- Main Authentication Container -->
+<main class="w-full max-w-form-width px-md md:px-0 z-10 relative">
+<!-- Header -->
+<div class="mb-lg text-center">
+<h1 class="font-hero-lg-mobile md:font-hero-lg text-hero-lg-mobile md:text-hero-lg text-on-surface mb-sm" id="authHeading">SYSTEM_LOGIN</h1>
+<p class="font-body-md text-body-md text-muted uppercase tracking-widest" id="authSubheading">Authentication Required // V_1.0</p>
+</div>
+<!-- Tab Switcher -->
+<div class="flex mb-md border border-border" role="tablist">
+<button aria-selected="true" class="auth-tab flex-1 py-sm font-nav-link text-nav-link uppercase tracking-widest transition-colors duration-200 bg-primary-container text-background" data-tab="login" id="tabLoginBtn" role="tab" type="button">Login</button>
+<button aria-selected="false" class="auth-tab flex-1 py-sm font-nav-link text-nav-link uppercase tracking-widest transition-colors duration-200 bg-transparent text-muted hover:text-on-surface" data-tab="register" id="tabRegisterBtn" role="tab" type="button">Register</button>
+</div>
+<!-- Auth Card -->
+<div class="bg-surface border border-border p-lg relative group">
+<!-- Decorative Corners -->
+<div class="absolute top-0 left-0 w-4 h-4 border-t border-l border-primary-container opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute top-0 right-0 w-4 h-4 border-t border-r border-primary-container opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 w-4 h-4 border-b border-l border-primary-container opacity-50 group-hover:opacity-100 transition-opacity"></div>
+<div class="absolute bottom-0 right-0 w-4 h-4 border-b border-r border-primary-container opacity-50 group-hover:opacity-100 transition-opacity"></div>
+
+<!-- LOGIN PANEL -->
+<div id="loginPanel">
+<form class="flex flex-col gap-md" id="loginForm">
+<!-- Username Field -->
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-muted uppercase" for="username">USERNAME</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-sm text-background z-10">person</span>
+<input class="w-full bg-[#E5E2E1] text-[#0A0A0A] font-body-md text-body-md border border-border focus:border-primary-container focus:ring-0 pl-10 pr-sm py-[10px] outline-none" id="username" name="username" placeholder="Enter username" required type="text">
+</div>
+</div>
+<!-- Password Field -->
+<div class="flex flex-col gap-sm mb-md">
+<label class="font-label-sm text-label-sm text-muted uppercase" for="password">PASSWORD</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-sm text-background z-10">lock</span>
+<input class="w-full bg-[#E5E2E1] text-[#0A0A0A] font-body-md text-body-md border border-border focus:border-primary-container focus:ring-0 pl-10 pr-sm py-[10px] outline-none tracking-widest" id="password" name="password" placeholder="••••••••" required type="password">
+</div>
+</div>
+<!-- Primary Action -->
+<button class="w-full font-nav-link text-nav-link text-primary-container border border-primary-container py-[12px] uppercase tracking-widest hover:bg-primary-container hover:text-background transition-colors duration-200 glitch-hover group relative overflow-hidden" type="submit">
+<span class="relative z-10">AUTHENTICATE</span>
+<div class="absolute inset-0 bg-primary-container translate-y-full group-hover:translate-y-0 transition-transform duration-200 z-0"></div>
+</button>
+<div class="hidden font-label-sm text-label-sm text-primary-container flex items-center gap-sm" id="loginMessage">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                    &gt; Access granted. Redirecting...
+                </div>
+<div class="bg-primary-container p-sm border border-primary-container flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-[#0A0A0A] uppercase font-bold">TEMP_LOGIN // DEMO_ACCOUNT</span>
+<span class="font-body-md text-body-md text-[#0A0A0A]">John Doe &mdash; johndoe / temp1234</span>
+</div>
+<!-- Secondary Action -->
+<button class="w-full inline-block text-center font-nav-link text-nav-link text-secondary border border-secondary py-[12px] uppercase tracking-widest hover:bg-secondary hover:text-background transition-colors duration-200 mt-sm" data-tab="register" type="button">
+                    CREATE_ACCOUNT
+                </button>
+</form>
+</div>
+
+<!-- REGISTER PANEL -->
+<div class="hidden" id="registerPanel">
+<form class="flex flex-col gap-md" id="registerForm">
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="reg-name">Full Name</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-sm text-muted text-[18px]">person</span>
+<input class="w-full bg-[#E5E2E1] text-[#0A0A0A] border border-border pl-10 py-[10px] font-body-md text-body-md focus:border-primary-container focus:outline-none focus:ring-0 transition-colors rounded-none" id="reg-name" name="name" placeholder="Jane Doe" required type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-sm">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="reg-email">Email Address</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-sm text-muted text-[18px]">mail</span>
+<input class="w-full bg-[#E5E2E1] text-[#0A0A0A] border border-border pl-10 py-[10px] font-body-md text-body-md focus:border-primary-container focus:outline-none focus:ring-0 transition-colors rounded-none" id="reg-email" name="email" placeholder="jane@example.com" required type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-sm mb-md">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="reg-password">Password</label>
+<div class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-sm text-muted text-[18px]">lock</span>
+<input class="w-full bg-[#E5E2E1] text-[#0A0A0A] border border-border pl-10 py-[10px] font-body-md text-body-md focus:border-primary-container focus:outline-none focus:ring-0 transition-colors rounded-none" id="reg-password" name="password" placeholder="••••••••" required type="password"/>
+</div>
+</div>
+<button class="w-full font-nav-link text-nav-link text-primary-container border border-primary-container py-[12px] uppercase tracking-widest hover:bg-primary-container hover:text-background transition-colors duration-200 glitch-hover group relative overflow-hidden" type="submit">
+<span class="relative z-10">INITIALIZE_PROFILE</span>
+<div class="absolute inset-0 bg-primary-container translate-y-full group-hover:translate-y-0 transition-transform duration-200 z-0"></div>
+</button>
+<div class="hidden font-label-sm text-label-sm text-primary-container flex items-center gap-sm" id="registerMessage">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+                    &gt; Profile initialized. Redirecting to login...
+                </div>
+<button class="w-full inline-block text-center font-nav-link text-nav-link text-secondary border border-secondary py-[12px] uppercase tracking-widest hover:bg-secondary hover:text-background transition-colors duration-200 mt-sm" data-tab="login" type="button">
+                    ALREADY DEPLOYED? LOGIN
+                </button>
+</form>
+</div>
+
+</div>
+<!-- System Status Footer -->
+<div class="mt-lg flex justify-between items-center border-t border-border pt-sm">
+<span class="font-label-sm text-label-sm text-muted flex items-center gap-1">
+<span class="w-2 h-2 bg-primary-container inline-block animate-pulse"></span>
+                SYS_ONLINE
+            </span>
+<span class="font-label-sm text-label-sm text-muted">PORT: 8080 // SECURE</span>
+</div>
+</main>
+<script>
+    // Demo/temp credentials for this static portfolio demo
+    var DEMO_USER = { username: 'johndoe', password: 'temp1234' };
+
+    var heading = document.getElementById('authHeading');
+    var subheading = document.getElementById('authSubheading');
+    var loginPanel = document.getElementById('loginPanel');
+    var registerPanel = document.getElementById('registerPanel');
+    var tabLoginBtn = document.getElementById('tabLoginBtn');
+    var tabRegisterBtn = document.getElementById('tabRegisterBtn');
+
+    function activateTab(tab) {
+        var isLogin = tab === 'login';
+        loginPanel.classList.toggle('hidden', !isLogin);
+        registerPanel.classList.toggle('hidden', isLogin);
+
+        tabLoginBtn.setAttribute('aria-selected', String(isLogin));
+        tabRegisterBtn.setAttribute('aria-selected', String(!isLogin));
+        tabLoginBtn.classList.toggle('bg-primary-container', isLogin);
+        tabLoginBtn.classList.toggle('text-background', isLogin);
+        tabLoginBtn.classList.toggle('bg-transparent', !isLogin);
+        tabLoginBtn.classList.toggle('text-muted', !isLogin);
+        tabRegisterBtn.classList.toggle('bg-primary-container', !isLogin);
+        tabRegisterBtn.classList.toggle('text-background', !isLogin);
+        tabRegisterBtn.classList.toggle('bg-transparent', isLogin);
+        tabRegisterBtn.classList.toggle('text-muted', isLogin);
+
+        heading.textContent = isLogin ? 'SYSTEM_LOGIN' : 'SYSTEM_REGISTER';
+        subheading.textContent = isLogin ? 'Authentication Required // V_1.0' : 'New Profile Setup // V_1.0';
+
+        if (typeof window.history.replaceState === 'function') {
+            window.history.replaceState(null, '', tab === 'login' ? 'login.html' : 'login.html#register');
+        }
+    }
+
+    document.querySelectorAll('[data-tab]').forEach(function (el) {
+        el.addEventListener('click', function () {
+            activateTab(el.getAttribute('data-tab'));
+        });
+    });
+
+    if (window.location.hash === '#register') {
+        activateTab('register');
+    }
+
+    document.getElementById('loginForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var username = document.getElementById('username').value.trim();
+        var password = document.getElementById('password').value;
+        var btn = this.querySelector('button[type="submit"]');
+        var msg = document.getElementById('loginMessage');
+
+        if (username !== DEMO_USER.username || password !== DEMO_USER.password) {
+            msg.classList.remove('hidden');
+            msg.classList.add('text-error');
+            msg.innerHTML = '<span class="material-symbols-outlined">error</span>&gt; Invalid credentials. Try the temp login below.';
+            return;
+        }
+
+        msg.classList.remove('text-error');
+        msg.innerHTML = '<span class="material-symbols-outlined" style="font-variation-settings: \'FILL\' 1;">check_circle</span>&gt; Access granted. Redirecting...';
+        btn.disabled = true;
+        btn.classList.add('opacity-50');
+        msg.classList.remove('hidden');
+        setTimeout(function () {
+            window.location.href = 'index.html';
+        }, 1200);
+    });
+
+    document.getElementById('registerForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var btn = this.querySelector('button[type="submit"]');
+        var msg = document.getElementById('registerMessage');
+        btn.disabled = true;
+        btn.classList.add('opacity-50');
+        msg.classList.remove('hidden');
+        setTimeout(function () {
+            btn.disabled = false;
+            btn.classList.remove('opacity-50');
+            msg.classList.add('hidden');
+            activateTab('login');
+        }, 1600);
+    });
+</script>
+
+</body></html>

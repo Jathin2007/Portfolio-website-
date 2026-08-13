@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects - PRECISION.DEV</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "outline": "#849396",
+                      "primary-fixed": "#9cf0ff",
+                      "inverse-on-surface": "#313030",
+                      "border": "#333333",
+                      "surface-container-lowest": "#0e0e0e",
+                      "tertiary": "#ffeac0",
+                      "surface": "#121212",
+                      "primary-fixed-dim": "#00daf3",
+                      "glass-bg": "rgba(10, 10, 10, 0.8)",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "on-primary-fixed": "#001f24",
+                      "tertiary-fixed": "#ffdf96",
+                      "on-tertiary-fixed-variant": "#594400",
+                      "background": "#131313",
+                      "error": "#FF3366",
+                      "on-tertiary-container": "#6f5500",
+                      "on-secondary-container": "#b4b5b5",
+                      "on-surface": "#e5e2e1",
+                      "secondary-fixed": "#e2e2e2",
+                      "surface-dim": "#131313",
+                      "on-tertiary-fixed": "#251a00",
+                      "tertiary-container": "#fec931",
+                      "primary-container": "#00e5ff",
+                      "inverse-primary": "#006875",
+                      "surface-container-low": "#1c1b1b",
+                      "secondary-container": "#454747",
+                      "on-primary-fixed-variant": "#004f58",
+                      "on-error": "#690005",
+                      "surface-bright": "#3a3939",
+                      "primary": "#c3f5ff",
+                      "on-primary": "#00363d",
+                      "outline-variant": "#3b494c",
+                      "error-container": "#93000a",
+                      "on-secondary-fixed-variant": "#454747",
+                      "surface-tint": "#00daf3",
+                      "muted": "#888888",
+                      "on-secondary": "#2f3131",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-container": "#201f1f",
+                      "surface-variant": "#353534",
+                      "surface-container-high": "#2a2a2a",
+                      "on-background": "#e5e2e1",
+                      "secondary": "#c6c6c7",
+                      "on-primary-container": "#00626e",
+                      "surface-container-highest": "#353534",
+                      "on-surface-variant": "#bac9cc",
+                      "tertiary-fixed-dim": "#f3bf26",
+                      "on-tertiary": "#3e2e00"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1200px",
+                      "xl": "120px",
+                      "md": "24px",
+                      "sm": "8px",
+                      "lg": "64px",
+                      "unit": "8px",
+                      "gutter": "24px",
+                      "form-width": "480px"
+              },
+              "fontFamily": {
+                      "nav-link": [
+                              "JetBrains Mono"
+                      ],
+                      "project-title": [
+                              "IBM Plex Serif"
+                      ],
+                      "hero-lg-mobile": [
+                              "IBM Plex Serif"
+                      ],
+                      "body-md": [
+                              "JetBrains Mono"
+                      ],
+                      "hero-lg": [
+                              "IBM Plex Serif"
+                      ],
+                      "section-header": [
+                              "IBM Plex Serif"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ]
+              },
+              "fontSize": {
+                      "nav-link": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "project-title": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "hero-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "15px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "hero-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "section-header": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+        }
+        .grayscale-img {
+            filter: grayscale(100%);
+            transition: filter 300ms ease;
+        }
+        .project-card:hover .grayscale-img {
+            filter: grayscale(0%);
+        }
+        .project-card {
+            border-left: 2px solid transparent;
+            transition: border-color 300ms ease;
+        }
+        .project-card:hover {
+            border-left-color: #00E5FF;
+        }
+      </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-lg py-sm max-w-container-max mx-auto bg-glass-bg backdrop-blur-xl border-b border-border left-1/2 -translate-x-1/2">
+<a class="font-project-title text-project-title text-on-background tracking-tighter" href="index.html">
+            PRECISION.DEV
+        </a>
+<nav class="hidden md:flex items-center gap-6"><a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="index.html">Home</a><a class="font-nav-link text-nav-link text-primary-container border-b-2 border-primary-container pb-1 hover:text-primary-fixed-dim transition-colors duration-300 cursor-pointer active:opacity-80" href="projects.html">Projects</a><a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="background.html">Background</a><a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="contact.html">Contact</a></nav>
+<a class="hidden md:inline-flex items-center justify-center px-4 py-2 border border-primary-container font-nav-link text-nav-link uppercase text-primary-container hover:bg-primary-container hover:text-background transition-colors duration-300 rounded-none cursor-pointer" download="" href="resume.pdf">
+            Download Resume
+        </a>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-xl px-lg pb-lg max-w-container-max mx-auto w-full">
+<!-- Header -->
+<div class="mb-lg pt-12 border-b border-border pb-6">
+<h1 class="font-hero-lg-mobile md:font-hero-lg text-hero-lg-mobile md:text-hero-lg text-on-background mb-4">Projects</h1><div class="inline-flex items-center gap-2 px-3 py-1 border border-primary-container bg-primary-container/10 mb-6">
+<span class="material-symbols-outlined text-primary-container text-[18px]">verified</span>
+<span class="font-label-sm text-label-sm text-primary-container uppercase tracking-wider">Core Production File // Target</span>
+</div>
+<p class="font-body-md text-body-md text-muted max-w-2xl">A curated selection of technical architecture, system design, and production-grade implementations.</p>
+</div>
+<!-- Filter Bar -->
+<div class="flex flex-wrap gap-4 mb-12 border-b border-border pb-4" id="filterBar"><button class="filter-btn font-nav-link text-nav-link uppercase text-primary-container border-b-2 border-primary-container pb-1 transition-colors" data-filter="all">All</button><button class="filter-btn font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary-container transition-colors pb-1 border-b-2 border-transparent" data-filter="react">React</button><button class="filter-btn font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary-container transition-colors pb-1 border-b-2 border-transparent" data-filter="node.js">Node.js</button><button class="filter-btn font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary-container transition-colors pb-1 border-b-2 border-transparent" data-filter="infrastructure">Infrastructure</button></div>
+<!-- Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<article class="project-card border border-border bg-surface flex flex-col group cursor-pointer h-full rounded-none" data-category="node.js infrastructure">
+<div class="relative h-48 overflow-hidden border-b border-border">
+<img alt="Project 1 Thumbnail" class="w-full h-full object-cover grayscale-img" data-alt="A stark, high-contrast digital wireframe of a complex distributed system architecture. Nodes and connections are illuminated in bright cyan against a deep black void. Brutalist minimalist design, technical, precise, evoking a high-end engineering blueprint." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoCSXmPTk96IpcSoIdfttZGUzQz19mxNGxkPqEhvbfoIaUvUEuT2ZiyQK3mCdooyyaRApCs7oO-54838m2lU36f3xc53BW4X9yKFk8pehFfFK78SyFEQ6INOYBLdwTq2XfYG3yjuoCH2-JLvVZgNHWAmNT8PVucct6uvIzqRDuhw6JwJkJFp1Z2b4db-xrt07fX28EwJ-1LkCVPm9fH16_033KQ3CSHtUwnHd_w-fki88ViDD3o0I5"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h2 class="font-project-title text-project-title text-on-surface mb-2">Distributed Queue Processor</h2>
+<p class="font-body-md text-body-md text-muted mb-6 flex-grow">A high-throughput message processing system designed for real-time data ingestion and robust fault tolerance.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">Node.js</span>
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">Redis</span>
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">Docker</span>
+</div>
+<div class="flex gap-4 border-t border-border pt-4">
+<a class="font-nav-link text-nav-link text-on-surface hover:text-primary-container transition-colors flex items-center gap-1 uppercase active:opacity-70" href="https://github.com" rel="noopener" target="_blank">
+                            View Case Study <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="font-nav-link text-nav-link text-on-surface hover:text-primary-container transition-colors flex items-center gap-1 uppercase active:opacity-70" href="https://github.com" rel="noopener" target="_blank">
+                            GitHub <span class="material-symbols-outlined text-[16px]">code</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="project-card border border-border bg-surface flex flex-col group cursor-pointer h-full rounded-none" data-category="react">
+<div class="relative h-48 overflow-hidden border-b border-border">
+<img alt="Project 2 Thumbnail" class="w-full h-full object-cover grayscale-img" data-alt="A dark mode interface visualization showing a real-time analytics dashboard. Sharp geometric charts and data tables rendered in muted greys with cyan highlights. Brutalist aesthetic, clean lines, technical and data-dense, looking like a terminal UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACnJs1mZ_mtppfQfWBxJnAFX_1Avd_Xj58MP96q_1ZDDhLiRsxhdmUavfQmSKMiH3dSPb390Ll5vqrTeZgXJygoDnFPXE1rO1lDHzcgo3TdS4pEFlbd-J6Yuir7rkDHWeRdguVey5BJvo-cqqB7xVZvRBrblBkDZ1L5lUk0HFCdmtWl9iUxAapS_hmmYMD5ryKEEIJtm7Rz7I-iL39ni78sUG40yb8Ow9mMmcHM7Fz2_F29aqhazEj"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h2 class="font-project-title text-project-title text-on-surface mb-2">Telemetry Dashboard UI</h2>
+<p class="font-body-md text-body-md text-muted mb-6 flex-grow">A performant frontend interface for visualizing thousands of concurrent metrics with sub-second rendering latency.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">React</span>
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">WebGL</span>
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">TypeScript</span>
+</div>
+<div class="flex gap-4 border-t border-border pt-4">
+<a class="font-nav-link text-nav-link text-on-surface hover:text-primary-container transition-colors flex items-center gap-1 uppercase active:opacity-70" href="https://github.com" rel="noopener" target="_blank">
+                            View Case Study <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="font-nav-link text-nav-link text-on-surface hover:text-primary-container transition-colors flex items-center gap-1 uppercase active:opacity-70" href="https://github.com" rel="noopener" target="_blank">
+                            GitHub <span class="material-symbols-outlined text-[16px]">code</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="project-card border border-border bg-surface flex flex-col group cursor-pointer h-full rounded-none" data-category="infrastructure">
+<div class="relative h-48 overflow-hidden border-b border-border">
+<img alt="Project 3 Thumbnail" class="w-full h-full object-cover grayscale-img" data-alt="An abstract representation of cloud infrastructure. Interlocking monolithic blocks floating in a dark, grid-lined void. Cinematic lighting, extreme contrast between deep shadows and sharp cyan edges. Brutalist, structural, representing solid backend architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU076kCkRHYTSFnAxOFBPlOUmr29UrEb1UIFGaRHtPx_aIGOgwXzvg8t5QyKSBMks4VOGGsWw2ZpZVB0cZJz2TyeDKiKdLDRV7vT430Rvhaku8zg2ae4jKUxA8wTcPmVaWKFj8t58UVcXfpl1Wz-srXn-61kuKCmNeZ5uzC4ZvhfZpaAmf51xV3_AdIEuT1Oqsj6mxSm4yowhXqF765PlAU5faiUUqEGy7sEBmgGNRfrCMfIwmka13"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h2 class="font-project-title text-project-title text-on-surface mb-2">Automated CI/CD Pipeline</h2>
+<p class="font-body-md text-body-md text-muted mb-6 flex-grow">Infrastructure as code implementation orchestrating zero-downtime deployments across multi-region clusters.</p>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">Infrastructure</span>
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">Terraform</span>
+<span class="font-label-sm text-label-sm text-primary-container border border-border px-2 py-1 uppercase tracking-wider">AWS</span>
+</div>
+<div class="flex gap-4 border-t border-border pt-4">
+<a class="font-nav-link text-nav-link text-on-surface hover:text-primary-container transition-colors flex items-center gap-1 uppercase active:opacity-70" href="https://github.com" rel="noopener" target="_blank">
+                            View Case Study <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+<a class="font-nav-link text-nav-link text-on-surface hover:text-primary-container transition-colors flex items-center gap-1 uppercase active:opacity-70" href="https://github.com" rel="noopener" target="_blank">
+                            GitHub <span class="material-symbols-outlined text-[16px]">code</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-lg px-lg flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto bg-surface border-t border-border mt-auto">
+<div class="font-body-md text-body-md text-on-surface mb-4 md:mb-0">
+            Built with Precision
+        </div>
+<div class="flex gap-6"><a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="https://github.com" rel="noopener" target="_blank">GitHub</a><a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary-container transition-colors duration-300" href="https://linkedin.com" rel="noopener" target="_blank">LinkedIn</a></div>
+</footer>
+<script>
+    document.getElementById('filterBar').addEventListener('click', function (e) {
+        var btn = e.target.closest('.filter-btn');
+        if (!btn) return;
+        document.querySelectorAll('.filter-btn').forEach(function (b) {
+            b.classList.remove('text-primary-container', 'border-primary-container');
+            b.classList.add('text-on-surface-variant', 'border-transparent');
+        });
+        btn.classList.remove('text-on-surface-variant', 'border-transparent');
+        btn.classList.add('text-primary-container', 'border-primary-container');
+
+        var filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.project-card').forEach(function (card) {
+            var cats = (card.getAttribute('data-category') || '').split(' ');
+            card.style.display = (filter === 'all' || cats.indexOf(filter) !== -1) ? '' : 'none';
+        });
+    });
+</script>
+</body></html>

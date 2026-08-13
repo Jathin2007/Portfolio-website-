@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PRECISION.DEV - Background</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&amp;family=IBM+Plex+Serif:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#849396",
+                        "primary-fixed": "#9cf0ff",
+                        "inverse-on-surface": "#313030",
+                        "border": "#333333",
+                        "surface-container-lowest": "#0e0e0e",
+                        "tertiary": "#ffeac0",
+                        "surface": "#121212",
+                        "primary-fixed-dim": "#00daf3",
+                        "glass-bg": "rgba(10, 10, 10, 0.8)",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-primary-fixed": "#001f24",
+                        "tertiary-fixed": "#ffdf96",
+                        "on-tertiary-fixed-variant": "#594400",
+                        "background": "#131313",
+                        "error": "#FF3366",
+                        "on-tertiary-container": "#6f5500",
+                        "on-secondary-container": "#b4b5b5",
+                        "on-surface": "#e5e2e1",
+                        "secondary-fixed": "#e2e2e2",
+                        "surface-dim": "#131313",
+                        "on-tertiary-fixed": "#251a00",
+                        "tertiary-container": "#fec931",
+                        "primary-container": "#00e5ff",
+                        "inverse-primary": "#006875",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-container": "#454747",
+                        "on-primary-fixed-variant": "#004f58",
+                        "on-error": "#690005",
+                        "surface-bright": "#3a3939",
+                        "primary": "#c3f5ff",
+                        "on-primary": "#00363d",
+                        "outline-variant": "#3b494c",
+                        "error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#454747",
+                        "surface-tint": "#00daf3",
+                        "muted": "#888888",
+                        "on-secondary": "#2f3131",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-container": "#201f1f",
+                        "surface-variant": "#353534",
+                        "surface-container-high": "#2a2a2a",
+                        "on-background": "#e5e2e1",
+                        "secondary": "#c6c6c7",
+                        "on-primary-container": "#00626e",
+                        "surface-container-highest": "#353534",
+                        "on-surface-variant": "#bac9cc",
+                        "tertiary-fixed-dim": "#f3bf26",
+                        "on-tertiary": "#3e2e00"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "xl": "120px",
+                        "md": "24px",
+                        "sm": "8px",
+                        "lg": "64px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "form-width": "480px"
+                    },
+                    "fontFamily": {
+                        "nav-link": ["JetBrains Mono"],
+                        "project-title": ["IBM Plex Serif"],
+                        "hero-lg-mobile": ["IBM Plex Serif"],
+                        "body-md": ["JetBrains Mono"],
+                        "hero-lg": ["IBM Plex Serif"],
+                        "section-header": ["IBM Plex Serif"],
+                        "label-sm": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "nav-link": ["14px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "project-title": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "hero-lg-mobile": ["40px", { "lineHeight": "1.1", "fontWeight": "600" }],
+                        "body-md": ["15px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "hero-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "section-header": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .tech-chip {
+            border: 1px solid #333333;
+            padding: 4px 8px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: #bac9cc;
+            display: inline-block;
+            margin-right: 4px;
+            margin-bottom: 4px;
+        }
+        .timeline-bullet {
+            width: 8px;
+            height: 8px;
+            background-color: #00E5FF;
+            position: absolute;
+            left: -4px;
+            top: 6px;
+        }
+        .cert-card {
+            border: 1px solid #333333;
+            background-color: #121212;
+            padding: 16px;
+        }
+        .cert-card:hover {
+            border-color: #00E5FF;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-glass-bg backdrop-blur-xl w-full top-0 left-0 border-b border-border fixed z-50 flex justify-between items-center px-lg py-sm max-w-container-max mx-auto left-0 right-0">
+<a class="font-project-title text-project-title text-on-background tracking-tighter" href="index.html">
+            PRECISION.DEV
+        </a>
+<nav class="hidden md:flex gap-md"><a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="index.html">Home</a><a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="projects.html">Projects</a><a class="font-nav-link text-nav-link uppercase text-primary-container border-b-2 border-primary-container pb-1 hover:text-primary-fixed-dim transition-colors duration-300 cursor-pointer active:opacity-80" href="background.html">Background</a><a class="font-nav-link text-nav-link uppercase text-on-surface-variant hover:text-primary-container transition-colors duration-300 cursor-pointer active:opacity-80" href="contact.html">Contact</a></nav>
+<div class="hidden md:block">
+<a class="inline-block border border-primary-container text-nav-link font-nav-link uppercase bg-transparent text-primary-container hover:bg-primary-container hover:text-surface-container-lowest transition-colors px-4 py-2 rounded-none" download="" href="resume.pdf">Download Resume</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-xl pb-lg px-lg max-w-container-max mx-auto w-full">
+<div class="mb-lg border-b border-border pb-md">
+<h1 class="font-hero-lg text-hero-lg text-on-background">SYSTEM.INFO</h1><div class="inline-flex items-center gap-sm mt-sm px-sm py-1 border border-primary-container bg-primary-container/10 text-primary-container font-nav-link text-label-sm uppercase tracking-widest animate-pulse"><span class="material-symbols-outlined text-[16px]">verified</span> CORE PRODUCTION FILE // DOWNLOAD TARGET</div>
+<p class="font-nav-link text-nav-link text-primary-container mt-sm uppercase tracking-widest">INITIALIZATION SEQUENCE COMPLETE. STATUS: OPTIMIZED.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Left: Timeline -->
+<div class="md:col-span-4 border-r border-border pr-md">
+<h2 class="font-section-header text-section-header mb-md">EXPERIENCE.LOG</h2>
+<div class="relative border-l border-border pl-md ml-sm space-y-lg">
+<div class="relative">
+<div class="timeline-bullet shadow-[0_0_8px_rgba(0,229,255,0.5)]"></div>
+<div class="font-nav-link text-nav-link text-primary-container">2021 - PRESENT</div>
+<h3 class="font-project-title text-project-title mt-sm">Senior Architect</h3>
+<p class="text-on-surface-variant mt-xs tracking-wide">Cyberdyne Systems</p>
+<p class="mt-sm text-sm">Built fast systems. Made them 40% faster.</p>
+</div>
+<div class="relative">
+<div class="timeline-bullet shadow-[0_0_8px_rgba(0,229,255,0.5)]"></div>
+<div class="font-nav-link text-nav-link text-primary-container">2018 - 2021</div>
+<h3 class="font-project-title text-project-title mt-sm">Backend Engineer</h3>
+<p class="text-on-surface-variant mt-xs">Tyrell Corp</p>
+<p class="mt-sm text-sm">Fixed old databases. Built new ways for data to move.</p>
+</div>
+</div>
+<h2 class="font-section-header text-section-header mt-lg mb-md">EDU.RECORD</h2>
+<div class="relative border-l border-border pl-md ml-sm">
+<div class="relative">
+<div class="timeline-bullet shadow-[0_0_8px_rgba(0,229,255,0.5)]"></div>
+<div class="font-nav-link text-nav-link text-primary-container">2014 - 2018</div>
+<h3 class="font-project-title text-project-title mt-sm">B.S. Computer Science</h3>
+<p class="text-on-surface-variant mt-xs tracking-wide">MIT</p>
+</div>
+</div>
+</div>
+<!-- Middle: Skills Matrix -->
+<div class="md:col-span-4 border-r border-border pr-md pl-md">
+<h2 class="font-section-header text-section-header mb-md">SKILLS.MATRIX</h2>
+<div class="space-y-md">
+<div class="bg-surface p-sm border border-border hover:border-primary-container/50 transition-colors">
+<div class="font-nav-link text-nav-link text-primary-container mb-sm uppercase border-b border-border pb-xs">Frontend</div>
+<div>
+<span class="tech-chip">React</span>
+<span class="tech-chip">Vue</span>
+<span class="tech-chip">TypeScript</span>
+<span class="tech-chip">Tailwind CSS</span>
+<span class="tech-chip">WebGL</span>
+</div>
+</div>
+<div class="bg-surface p-sm border border-border hover:border-primary-container/50 transition-colors">
+<div class="font-nav-link text-nav-link text-primary-container mb-sm uppercase border-b border-border pb-xs">Backend</div>
+<div>
+<span class="tech-chip">Node.js</span>
+<span class="tech-chip">Python</span>
+<span class="tech-chip">Go</span>
+<span class="tech-chip">PostgreSQL</span>
+<span class="tech-chip">Redis</span>
+</div>
+</div>
+<div class="bg-surface p-sm border border-border hover:border-primary-container/50 transition-colors">
+<div class="font-nav-link text-nav-link text-primary-container mb-sm uppercase border-b border-border pb-xs">Infrastructure</div>
+<div>
+<span class="tech-chip">Docker</span>
+<span class="tech-chip">Kubernetes</span>
+<span class="tech-chip">Terraform</span>
+<span class="tech-chip">CI/CD</span>
+<span class="tech-chip">AWS</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: Certifications -->
+<div class="md:col-span-4 pl-md">
+<h2 class="font-section-header text-section-header mb-md">CERT.MODULES</h2>
+<div class="grid grid-cols-2 gap-sm">
+<div class="cert-card flex flex-col justify-between h-32 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">cloud</span>
+<div>
+<div class="font-nav-link text-label-sm text-on-surface-variant">AWS</div>
+<div class="font-nav-link text-nav-link">Solutions Arch.</div>
+</div>
+</div>
+<div class="cert-card flex flex-col justify-between h-32 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">public</span>
+<div>
+<div class="font-nav-link text-label-sm text-on-surface-variant">Google</div>
+<div class="font-nav-link text-nav-link">Cloud Engineer</div>
+</div>
+</div>
+<div class="cert-card flex flex-col justify-between h-32 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">code</span>
+<div>
+<div class="font-nav-link text-label-sm text-on-surface-variant">Meta</div>
+<div class="font-nav-link text-nav-link">Frontend Dev</div>
+</div>
+</div>
+<div class="cert-card flex flex-col justify-between h-32 transition-colors duration-300">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">shield</span>
+<div>
+<div class="font-nav-link text-label-sm text-on-surface-variant">CompTIA</div>
+<div class="font-nav-link text-nav-link">Security+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface w-full bottom-0 border-t border-border">
+<div class="w-full py-lg px-lg flex flex-col md:flex-row justify-between items-center max-w-container-max mx-auto">
+<div class="font-nav-link text-nav-link text-primary">Built with Precision</div>
+<div class="font-body-md text-body-md text-on-surface text-center md:text-left my-sm md:my-0">
+                © 2024 SYSTEM.
+            </div>
+<div class="flex gap-md">
+<a class="font-body-md text-body-md text-muted hover:text-primary-container transition-all scale-x-105 transition-transform" href="https://github.com" rel="noopener" target="_blank">GitHub <span class="material-symbols-outlined text-[14px] align-middle ml-1">north_east</span></a>
+<a class="font-body-md text-body-md text-muted hover:text-primary-container transition-all scale-x-105 transition-transform" href="https://linkedin.com" rel="noopener" target="_blank">LinkedIn <span class="material-symbols-outlined text-[14px] align-middle ml-1">north_east</span></a>
+</div>
+</div>
+</footer>
+</body></html>
